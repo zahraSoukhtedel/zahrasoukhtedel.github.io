@@ -34,6 +34,7 @@ Before starting my master's, I spent two and a half years as a Data Scientist on
 ## Honors & Achievements
 
 - Admitted to the Ph.D. program in Computer Science at the University of Southern California (Fall 2025), with funding through National Institutes of Health research grants; unable to enrol due to U.S. travel restrictions.
+- Awarded the France Excellence Scholarship by the French Embassy in Iran.
 - *High Performer* recognition in Digikala's annual performance review.
 - Ranked in the top 0.3% of about 150,000 participants in Iran's nationwide university entrance exam.
 - Passed the first stage of the Iran National Mathematics and Computer Science Olympiad.
